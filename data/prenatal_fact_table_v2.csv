@@ -1,0 +1,1001 @@
+Appointment_Key,Age_Group,Region_Group,Reminder_Opt_In,Follow_Up_Status,Month,Quarter,Year,Service_Type,Service_Category,Trimester,Reminder_Sent_Count,Delay_Days,Appointment_Status
+A0001,25-34,Aegean,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0002,25-34,Black Sea,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0003,25-34,Marmara,Yes,Inactive,9,3,2025,OB-GYN Consultation,Consultation,First,3,,Cancelled
+A0004,25-34,Central Anatolia,No,Inactive,7,3,2025,Routine Check-up,Antenatal Care,Second,0,,Missed
+A0005,25-34,Central Anatolia,No,Inactive,6,2,2025,Routine Check-up,Antenatal Care,Third,0,,Missed
+A0006,35+,Mediterranean,Yes,Inactive,3,1,2025,Lab Panel,Diagnostics,Second,2,,Cancelled
+A0007,25-34,Aegean,No,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0008,35+,Central Anatolia,No,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,0,,Cancelled
+A0009,25-34,Marmara,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0010,18-24,Marmara,No,Active,11,4,2025,Lab Panel,Diagnostics,First,0,12.0,Rescheduled
+A0011,35+,Mediterranean,No,Active,11,4,2025,OB-GYN Consultation,Consultation,Second,0,,Missed
+A0012,18-24,Black Sea,No,Active,1,1,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0013,35+,Central Anatolia,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0014,25-34,Marmara,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Second,2,1.0,Completed
+A0015,18-24,Central Anatolia,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0016,18-24,Central Anatolia,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0017,35+,Marmara,No,Active,12,4,2025,Lab Panel,Diagnostics,Unknown,1,14.0,Rescheduled
+A0018,18-24,Mediterranean,Yes,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0019,25-34,Black Sea,No,Active,1,1,2025,Detail Ultrasound,Imaging,Third,0,0.0,Completed
+A0020,18-24,Aegean,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Second,3,,Missed
+A0021,35+,Aegean,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Second,3,0.0,Completed
+A0022,35+,Central Anatolia,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Third,2,5.0,Completed
+A0023,35+,Marmara,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Third,2,7.0,Rescheduled
+A0024,18-24,Aegean,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,3,3.0,Completed
+A0025,25-34,Marmara,No,Active,11,4,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0026,25-34,Central Anatolia,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0027,18-24,Marmara,Yes,Active,1,1,2025,Lab Panel,Diagnostics,First,2,0.0,Completed
+A0028,35+,Aegean,No,Active,3,1,2025,OB-GYN Consultation,Consultation,Unknown,0,,Missed
+A0029,25-34,Marmara,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Second,2,3.0,Completed
+A0030,18-24,Mediterranean,Yes,Inactive,6,2,2025,OB-GYN Consultation,Consultation,Unknown,3,,Missed
+A0031,18-24,Central Anatolia,Yes,Inactive,7,3,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0032,25-34,Mediterranean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Second,2,1.0,Completed
+A0033,25-34,Aegean,Yes,Inactive,4,2,2025,Routine Check-up,Antenatal Care,Second,2,,Missed
+A0034,25-34,Black Sea,Yes,Inactive,2,1,2025,Routine Check-up,Antenatal Care,First,2,,Cancelled
+A0035,25-34,Marmara,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,1,1.0,Completed
+A0036,18-24,Marmara,Yes,Inactive,11,4,2025,Detail Ultrasound,Imaging,Second,3,,Missed
+A0037,18-24,Central Anatolia,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Third,2,1.0,Completed
+A0038,25-34,Central Anatolia,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Second,3,,Missed
+A0039,18-24,Marmara,Yes,Inactive,11,4,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0040,35+,Central Anatolia,No,Active,8,3,2025,Routine Check-up,Antenatal Care,Second,0,0.0,Completed
+A0041,18-24,Aegean,Yes,Inactive,10,4,2025,Detail Ultrasound,Imaging,Second,3,,Cancelled
+A0042,25-34,Aegean,No,Active,12,4,2025,OB-GYN Consultation,Consultation,Second,0,,Missed
+A0043,35+,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,First,2,2.0,Completed
+A0044,18-24,Central Anatolia,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0045,25-34,Central Anatolia,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Unknown,3,0.0,Completed
+A0046,18-24,Black Sea,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0047,25-34,Marmara,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0048,25-34,Marmara,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Unknown,2,,Cancelled
+A0049,25-34,Marmara,No,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,0,,Cancelled
+A0050,35+,Aegean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,2.0,Completed
+A0051,18-24,Mediterranean,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0052,35+,Aegean,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Third,2,,Missed
+A0053,25-34,Mediterranean,No,Active,6,2,2025,Detail Ultrasound,Imaging,First,0,,Missed
+A0054,25-34,Aegean,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0055,18-24,Unknown,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0056,25-34,Marmara,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0057,18-24,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0058,25-34,Black Sea,Yes,Active,8,3,2025,Lab Panel,Diagnostics,Third,1,,Missed
+A0059,25-34,Mediterranean,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Second,3,0.0,Completed
+A0060,25-34,Marmara,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,First,3,0.0,Completed
+A0061,25-34,Marmara,No,Inactive,8,3,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0062,25-34,Central Anatolia,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,Third,2,1.0,Completed
+A0063,25-34,Central Anatolia,Yes,Inactive,7,3,2025,Lab Panel,Diagnostics,First,3,,Missed
+A0064,35+,Aegean,Yes,Inactive,7,3,2025,OB-GYN Consultation,Consultation,Unknown,2,0.0,Completed
+A0065,25-34,Mediterranean,Yes,Inactive,6,2,2025,Detail Ultrasound,Imaging,Third,2,0.0,Completed
+A0066,25-34,Central Anatolia,No,Active,8,3,2025,Routine Check-up,Antenatal Care,Unknown,0,,Missed
+A0067,18-24,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Second,1,,Missed
+A0068,25-34,Central Anatolia,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,First,3,1.0,Completed
+A0069,18-24,Marmara,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Second,1,,Missed
+A0070,25-34,Central Anatolia,No,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Second,1,7.0,Completed
+A0071,25-34,Aegean,Yes,Active,10,4,2025,Routine Check-up,Antenatal Care,Second,3,,Cancelled
+A0072,35+,Central Anatolia,No,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Unknown,0,,Missed
+A0073,25-34,Aegean,Yes,Inactive,4,2,2025,Lab Panel,Diagnostics,First,2,,Cancelled
+A0074,18-24,Central Anatolia,No,Inactive,5,2,2025,Detail Ultrasound,Imaging,Second,1,,Missed
+A0075,35+,Central Anatolia,No,Active,12,4,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0076,35+,Marmara,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Second,1,,Cancelled
+A0077,25-34,Central Anatolia,Yes,Inactive,12,4,2025,Lab Panel,Diagnostics,Third,1,,Missed
+A0078,35+,Black Sea,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0079,35+,Aegean,No,Active,7,3,2025,Detail Ultrasound,Imaging,Second,1,1.0,Completed
+A0080,25-34,Mediterranean,No,Active,4,2,2025,Lab Panel,Diagnostics,Second,0,2.0,Completed
+A0081,18-24,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,2,,Missed
+A0082,18-24,Black Sea,No,Active,10,4,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0083,25-34,Marmara,Yes,Inactive,12,4,2025,Routine Check-up,Antenatal Care,Unknown,1,,Missed
+A0084,25-34,Mediterranean,No,Active,8,3,2025,Routine Check-up,Antenatal Care,First,0,1.0,Completed
+A0085,25-34,Aegean,No,Inactive,10,4,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0086,18-24,Marmara,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0087,35+,Black Sea,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0088,35+,Marmara,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0089,25-34,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Second,1,,Cancelled
+A0090,25-34,Marmara,Yes,Active,2,1,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0091,35+,Aegean,No,Active,10,4,2025,Routine Check-up,Antenatal Care,Unknown,0,2.0,Completed
+A0092,25-34,Marmara,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,2,1.0,Completed
+A0093,18-24,Central Anatolia,Yes,Inactive,8,3,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0094,18-24,Central Anatolia,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0095,18-24,Marmara,No,Active,11,4,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0096,35+,Aegean,Yes,Inactive,6,2,2025,Detail Ultrasound,Imaging,Third,2,,Missed
+A0097,25-34,Black Sea,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0098,25-34,Marmara,No,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,0,,Cancelled
+A0099,25-34,Mediterranean,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0100,25-34,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Second,1,1.0,Completed
+A0101,25-34,Black Sea,No,Active,1,1,2025,Routine Check-up,Antenatal Care,First,0,15.0,Rescheduled
+A0102,18-24,Aegean,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Third,2,0.0,Completed
+A0103,25-34,Aegean,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Unknown,3,,Missed
+A0104,25-34,Black Sea,Yes,Inactive,10,4,2025,Lab Panel,Diagnostics,Second,1,1.0,Completed
+A0105,25-34,Marmara,No,Active,5,2,2025,Detail Ultrasound,Imaging,Second,0,,Missed
+A0106,18-24,Black Sea,Yes,Active,6,2,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0107,25-34,Aegean,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Second,3,,Cancelled
+A0108,25-34,Marmara,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0109,25-34,Marmara,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Unknown,1,0.0,Completed
+A0110,25-34,Unknown,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0111,25-34,Aegean,No,Inactive,2,1,2025,OB-GYN Consultation,Consultation,Second,0,0.0,Completed
+A0112,25-34,Marmara,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0113,25-34,Black Sea,No,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,0,,Cancelled
+A0114,25-34,Black Sea,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Unknown,1,,Missed
+A0115,18-24,Mediterranean,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0116,35+,Mediterranean,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,Third,2,,Missed
+A0117,18-24,Central Anatolia,Yes,Inactive,11,4,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0118,18-24,Black Sea,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0119,25-34,Marmara,Yes,Inactive,3,1,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0120,35+,Black Sea,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0121,25-34,Aegean,No,Active,7,3,2025,Detail Ultrasound,Imaging,First,0,18.0,Rescheduled
+A0122,18-24,Central Anatolia,Yes,Inactive,10,4,2025,Lab Panel,Diagnostics,First,2,,Cancelled
+A0123,25-34,Marmara,No,Active,10,4,2025,Detail Ultrasound,Imaging,Third,0,,Missed
+A0124,25-34,Central Anatolia,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,3,,Missed
+A0125,18-24,Central Anatolia,Yes,Inactive,12,4,2025,Routine Check-up,Antenatal Care,Third,2,11.0,Rescheduled
+A0126,25-34,Marmara,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0127,18-24,Mediterranean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Third,3,,Missed
+A0128,25-34,Aegean,No,Active,5,2,2025,OB-GYN Consultation,Consultation,Second,0,6.0,Rescheduled
+A0129,25-34,Central Anatolia,Yes,Inactive,12,4,2025,Routine Check-up,Antenatal Care,Unknown,1,0.0,Completed
+A0130,18-24,Marmara,No,Active,10,4,2025,Lab Panel,Diagnostics,Second,0,,Missed
+A0131,18-24,Aegean,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Second,2,,Cancelled
+A0132,25-34,Central Anatolia,No,Active,8,3,2025,Routine Check-up,Antenatal Care,Third,0,,Missed
+A0133,18-24,Central Anatolia,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Unknown,2,0.0,Completed
+A0134,25-34,Aegean,No,Active,1,1,2025,OB-GYN Consultation,Consultation,Third,0,2.0,Completed
+A0135,35+,Black Sea,No,Inactive,8,3,2025,Lab Panel,Diagnostics,Second,0,,Cancelled
+A0136,25-34,Aegean,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0137,25-34,Central Anatolia,No,Inactive,12,4,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0138,18-24,Central Anatolia,Yes,Inactive,6,2,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0139,25-34,Black Sea,Yes,Inactive,6,2,2025,Routine Check-up,Antenatal Care,Second,1,,Cancelled
+A0140,25-34,Central Anatolia,Yes,Inactive,3,1,2025,Routine Check-up,Antenatal Care,Second,3,,Cancelled
+A0141,18-24,Marmara,Yes,Inactive,2,1,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0142,25-34,Black Sea,No,Active,2,1,2025,Detail Ultrasound,Imaging,First,0,1.0,Completed
+A0143,25-34,Black Sea,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,First,2,,Missed
+A0144,Unknown,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Second,3,3.0,Completed
+A0145,25-34,Aegean,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,1,1.0,Completed
+A0146,25-34,Black Sea,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0147,25-34,Mediterranean,No,Active,2,1,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0148,18-24,Central Anatolia,Yes,Inactive,3,1,2025,Detail Ultrasound,Imaging,Unknown,3,,Missed
+A0149,18-24,Mediterranean,Yes,Inactive,8,3,2025,Routine Check-up,Antenatal Care,Second,1,5.0,Completed
+A0150,25-34,Marmara,No,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Third,0,1.0,Completed
+A0151,25-34,Black Sea,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,First,3,,Cancelled
+A0152,35+,Central Anatolia,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0153,25-34,Marmara,No,Inactive,3,1,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0154,25-34,Marmara,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,First,2,5.0,Completed
+A0155,35+,Aegean,Yes,Active,5,2,2025,Lab Panel,Diagnostics,First,2,2.0,Completed
+A0156,18-24,Black Sea,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,First,1,17.0,Rescheduled
+A0157,18-24,Marmara,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,First,3,2.0,Completed
+A0158,25-34,Central Anatolia,No,Active,4,2,2025,Lab Panel,Diagnostics,Unknown,0,,Missed
+A0159,25-34,Unknown,Yes,Inactive,6,2,2025,Routine Check-up,Antenatal Care,First,1,,Cancelled
+A0160,35+,Aegean,No,Inactive,6,2,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0161,25-34,Marmara,Yes,Inactive,4,2,2025,OB-GYN Consultation,Consultation,First,2,0.0,Completed
+A0162,25-34,Marmara,Yes,Inactive,7,3,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0163,25-34,Marmara,Yes,Inactive,7,3,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0164,25-34,Mediterranean,No,Active,3,1,2025,Routine Check-up,Antenatal Care,First,0,0.0,Completed
+A0165,25-34,Aegean,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0166,25-34,Marmara,Yes,Inactive,6,2,2025,Detail Ultrasound,Imaging,Third,2,,Cancelled
+A0167,25-34,Aegean,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0168,25-34,Black Sea,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0169,18-24,Marmara,Yes,Inactive,2,1,2025,OB-GYN Consultation,Consultation,Third,3,,Missed
+A0170,25-34,Black Sea,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,First,2,,Cancelled
+A0171,35+,Central Anatolia,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,2,,Cancelled
+A0172,25-34,Marmara,Yes,Inactive,9,3,2025,Detail Ultrasound,Imaging,Third,1,,Missed
+A0173,25-34,Aegean,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Third,3,3.0,Rescheduled
+A0174,35+,Marmara,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0175,35+,Central Anatolia,No,Active,5,2,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0176,18-24,Mediterranean,Yes,Inactive,5,2,2025,Routine Check-up,Antenatal Care,First,3,,Cancelled
+A0177,35+,Central Anatolia,No,Active,3,1,2025,Lab Panel,Diagnostics,Second,0,2.0,Completed
+A0178,18-24,Mediterranean,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Unknown,2,20.0,Rescheduled
+A0179,25-34,Aegean,No,Active,4,2,2025,Routine Check-up,Antenatal Care,First,0,0.0,Completed
+A0180,25-34,Black Sea,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Third,3,3.0,Completed
+A0181,25-34,Black Sea,No,Active,12,4,2025,Routine Check-up,Antenatal Care,Second,0,0.0,Completed
+A0182,25-34,Mediterranean,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,3,,Missed
+A0183,25-34,Aegean,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Second,1,5.0,Completed
+A0184,25-34,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,First,1,21.0,Rescheduled
+A0185,25-34,Black Sea,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,First,1,,Cancelled
+A0186,18-24,Aegean,Yes,Active,4,2,2025,Lab Panel,Diagnostics,First,2,2.0,Completed
+A0187,25-34,Marmara,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Unknown,3,0.0,Completed
+A0188,35+,Mediterranean,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,First,2,5.0,Completed
+A0189,18-24,Black Sea,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Third,2,18.0,Rescheduled
+A0190,25-34,Marmara,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Second,1,7.0,Completed
+A0191,25-34,Mediterranean,Yes,Inactive,6,2,2025,OB-GYN Consultation,Consultation,Third,3,,Missed
+A0192,25-34,Unknown,No,Active,2,1,2025,OB-GYN Consultation,Consultation,First,0,0.0,Completed
+A0193,25-34,Aegean,No,Active,8,3,2025,OB-GYN Consultation,Consultation,Unknown,0,,Missed
+A0194,35+,Mediterranean,No,Active,10,4,2025,OB-GYN Consultation,Consultation,First,0,0.0,Completed
+A0195,35+,Marmara,No,Active,5,2,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0196,25-34,Black Sea,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,3,,Missed
+A0197,25-34,Black Sea,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Unknown,1,0.0,Completed
+A0198,25-34,Marmara,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,First,1,2.0,Completed
+A0199,25-34,Central Anatolia,Yes,Active,11,4,2025,Lab Panel,Diagnostics,First,2,3.0,Completed
+A0200,35+,Mediterranean,Yes,Inactive,5,2,2025,Lab Panel,Diagnostics,Second,1,2.0,Completed
+A0201,25-34,Aegean,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Second,1,5.0,Completed
+A0202,35+,Marmara,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0203,25-34,Central Anatolia,Yes,Active,6,2,2025,Lab Panel,Diagnostics,First,2,5.0,Completed
+A0204,25-34,Marmara,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0205,25-34,Central Anatolia,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,First,2,0.0,Completed
+A0206,25-34,Aegean,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0207,25-34,Marmara,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0208,25-34,Central Anatolia,No,Active,11,4,2025,Lab Panel,Diagnostics,Second,0,,Cancelled
+A0209,25-34,Mediterranean,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Unknown,1,2.0,Completed
+A0210,25-34,Aegean,No,Active,1,1,2025,OB-GYN Consultation,Consultation,First,0,5.0,Completed
+A0211,18-24,Marmara,No,Active,7,3,2025,Detail Ultrasound,Imaging,First,1,5.0,Completed
+A0212,25-34,Marmara,No,Active,1,1,2025,Detail Ultrasound,Imaging,Second,0,5.0,Completed
+A0213,25-34,Aegean,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Third,2,1.0,Completed
+A0214,25-34,Black Sea,Yes,Inactive,12,4,2025,Routine Check-up,Antenatal Care,Second,3,,Missed
+A0215,35+,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,First,2,,Missed
+A0216,25-34,Aegean,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,First,3,,Cancelled
+A0217,25-34,Black Sea,No,Active,6,2,2025,Routine Check-up,Antenatal Care,Third,0,0.0,Completed
+A0218,18-24,Aegean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0219,18-24,Aegean,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0220,25-34,Mediterranean,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Unknown,1,1.0,Completed
+A0221,25-34,Black Sea,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,First,1,3.0,Completed
+A0222,25-34,Marmara,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0223,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,1,13.0,Rescheduled
+A0224,35+,Marmara,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0225,18-24,Mediterranean,Yes,Inactive,2,1,2025,Lab Panel,Diagnostics,Third,2,,Missed
+A0226,25-34,Mediterranean,No,Active,4,2,2025,Routine Check-up,Antenatal Care,First,1,,Missed
+A0227,25-34,Marmara,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,3,3.0,Completed
+A0228,18-24,Marmara,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,First,3,0.0,Completed
+A0229,25-34,Black Sea,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Unknown,2,0.0,Completed
+A0230,18-24,Black Sea,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0231,Unknown,Central Anatolia,No,Active,1,1,2025,Routine Check-up,Antenatal Care,Second,0,,Missed
+A0232,18-24,Central Anatolia,No,Inactive,10,4,2025,Lab Panel,Diagnostics,Second,0,,Cancelled
+A0233,35+,Aegean,Yes,Inactive,5,2,2025,Routine Check-up,Antenatal Care,Third,2,,Cancelled
+A0234,25-34,Central Anatolia,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,Second,2,2.0,Completed
+A0235,25-34,Unknown,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,First,2,,Missed
+A0236,25-34,Marmara,Yes,Active,10,4,2025,Routine Check-up,Antenatal Care,Third,1,2.0,Completed
+A0237,25-34,Mediterranean,No,Active,6,2,2025,Detail Ultrasound,Imaging,Second,0,2.0,Completed
+A0238,25-34,Marmara,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0239,25-34,Marmara,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0240,25-34,Aegean,Yes,Inactive,5,2,2025,Lab Panel,Diagnostics,Unknown,2,0.0,Completed
+A0241,25-34,Central Anatolia,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0242,18-24,Mediterranean,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0243,18-24,Central Anatolia,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Unknown,3,1.0,Completed
+A0244,18-24,Unknown,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Second,3,3.0,Completed
+A0245,35+,Black Sea,No,Inactive,3,1,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0246,25-34,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Second,3,0.0,Completed
+A0247,25-34,Central Anatolia,Yes,Inactive,1,1,2025,Lab Panel,Diagnostics,Third,3,,Missed
+A0248,18-24,Aegean,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0249,25-34,Marmara,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,Second,2,1.0,Completed
+A0250,25-34,Marmara,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,3,0.0,Completed
+A0251,35+,Aegean,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0252,35+,Central Anatolia,No,Active,8,3,2025,OB-GYN Consultation,Consultation,First,0,1.0,Completed
+A0253,25-34,Black Sea,No,Active,1,1,2025,Detail Ultrasound,Imaging,Unknown,0,5.0,Completed
+A0254,25-34,Central Anatolia,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Third,2,1.0,Completed
+A0255,25-34,Mediterranean,No,Active,12,4,2025,Lab Panel,Diagnostics,Unknown,0,,Missed
+A0256,25-34,Aegean,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0257,35+,Central Anatolia,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0258,25-34,Central Anatolia,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,3,1.0,Completed
+A0259,35+,Marmara,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0260,25-34,Central Anatolia,No,Active,12,4,2025,Detail Ultrasound,Imaging,Unknown,0,1.0,Completed
+A0261,35+,Mediterranean,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Third,3,3.0,Completed
+A0262,35+,Unknown,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0263,25-34,Aegean,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,Second,3,,Missed
+A0264,25-34,Mediterranean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Third,3,0.0,Completed
+A0265,Unknown,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,First,3,2.0,Completed
+A0266,25-34,Central Anatolia,Yes,Inactive,6,2,2025,Routine Check-up,Antenatal Care,First,3,,Cancelled
+A0267,25-34,Aegean,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0268,25-34,Marmara,Yes,Inactive,4,2,2025,Lab Panel,Diagnostics,First,2,0.0,Completed
+A0269,18-24,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,First,3,,Cancelled
+A0270,25-34,Marmara,Yes,Inactive,2,1,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0271,25-34,Black Sea,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Second,3,0.0,Completed
+A0272,25-34,Marmara,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,3,,Missed
+A0273,25-34,Marmara,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Third,2,1.0,Completed
+A0274,25-34,Central Anatolia,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Second,2,,Cancelled
+A0275,35+,Central Anatolia,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,3,0.0,Completed
+A0276,18-24,Aegean,No,Active,2,1,2025,OB-GYN Consultation,Consultation,Unknown,0,0.0,Completed
+A0277,35+,Aegean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Third,1,1.0,Completed
+A0278,25-34,Central Anatolia,Yes,Inactive,11,4,2025,Detail Ultrasound,Imaging,Second,3,3.0,Completed
+A0279,25-34,Aegean,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Second,3,,Missed
+A0280,35+,Black Sea,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0281,25-34,Marmara,No,Inactive,2,1,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0282,25-34,Black Sea,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,1,3.0,Completed
+A0283,18-24,Marmara,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Third,2,,Missed
+A0284,35+,Central Anatolia,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Third,2,0.0,Completed
+A0285,25-34,Marmara,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0286,25-34,Black Sea,No,Active,11,4,2025,Detail Ultrasound,Imaging,First,0,0.0,Completed
+A0287,25-34,Central Anatolia,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Third,3,,Missed
+A0288,25-34,Marmara,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0289,25-34,Aegean,No,Active,1,1,2025,Lab Panel,Diagnostics,Second,0,,Missed
+A0290,18-24,Mediterranean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,1,1.0,Completed
+A0291,35+,Central Anatolia,No,Active,5,2,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0292,25-34,Central Anatolia,No,Inactive,1,1,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0293,18-24,Central Anatolia,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0294,25-34,Aegean,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Second,3,0.0,Completed
+A0295,25-34,Marmara,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0296,25-34,Mediterranean,No,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,0,,Missed
+A0297,25-34,Central Anatolia,Yes,Inactive,3,1,2025,Routine Check-up,Antenatal Care,First,3,,Missed
+A0298,35+,Central Anatolia,No,Active,4,2,2025,Routine Check-up,Antenatal Care,First,0,5.0,Completed
+A0299,35+,Mediterranean,No,Active,4,2,2025,OB-GYN Consultation,Consultation,Unknown,1,3.0,Completed
+A0300,25-34,Black Sea,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Third,1,1.0,Completed
+A0301,18-24,Central Anatolia,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,First,3,2.0,Completed
+A0302,18-24,Marmara,Yes,Inactive,11,4,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0303,35+,Central Anatolia,Yes,Inactive,12,4,2025,Routine Check-up,Antenatal Care,Third,2,,Missed
+A0304,18-24,Black Sea,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Unknown,3,2.0,Completed
+A0305,18-24,Aegean,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0306,25-34,Marmara,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0307,25-34,Unknown,Yes,Inactive,8,3,2025,OB-GYN Consultation,Consultation,First,2,,Missed
+A0308,18-24,Marmara,No,Active,7,3,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0309,25-34,Marmara,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Unknown,3,0.0,Completed
+A0310,25-34,Marmara,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,2,2.0,Completed
+A0311,25-34,Central Anatolia,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0312,18-24,Central Anatolia,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0313,25-34,Mediterranean,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Unknown,1,2.0,Completed
+A0314,25-34,Central Anatolia,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Third,1,1.0,Completed
+A0315,35+,Black Sea,No,Inactive,7,3,2025,Routine Check-up,Antenatal Care,Unknown,0,,Missed
+A0316,25-34,Central Anatolia,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,Second,2,10.0,Rescheduled
+A0317,35+,Aegean,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0318,25-34,Mediterranean,No,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,0,,Missed
+A0319,25-34,Black Sea,No,Active,1,1,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0320,25-34,Marmara,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0321,25-34,Black Sea,No,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,0,3.0,Completed
+A0322,25-34,Central Anatolia,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0323,25-34,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,First,3,0.0,Completed
+A0324,25-34,Marmara,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,1,3.0,Completed
+A0325,25-34,Central Anatolia,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0326,25-34,Marmara,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0327,25-34,Marmara,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0328,18-24,Marmara,No,Active,12,4,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0329,18-24,Aegean,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Unknown,2,2.0,Completed
+A0330,25-34,Marmara,Yes,Inactive,3,1,2025,Detail Ultrasound,Imaging,Third,2,,Missed
+A0331,25-34,Central Anatolia,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,1,,Missed
+A0332,25-34,Central Anatolia,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Third,3,0.0,Completed
+A0333,25-34,Mediterranean,No,Active,3,1,2025,OB-GYN Consultation,Consultation,First,0,0.0,Completed
+A0334,25-34,Marmara,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Unknown,2,2.0,Completed
+A0335,25-34,Central Anatolia,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0336,25-34,Mediterranean,No,Active,6,2,2025,Routine Check-up,Antenatal Care,First,0,0.0,Completed
+A0337,18-24,Mediterranean,No,Active,7,3,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0338,18-24,Marmara,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Third,3,,Missed
+A0339,25-34,Black Sea,Yes,Inactive,8,3,2025,Routine Check-up,Antenatal Care,First,2,,Missed
+A0340,25-34,Aegean,No,Inactive,2,1,2025,OB-GYN Consultation,Consultation,Second,0,,Cancelled
+A0341,18-24,Marmara,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,First,2,3.0,Completed
+A0342,18-24,Black Sea,No,Active,12,4,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0343,25-34,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,2,,Missed
+A0344,25-34,Central Anatolia,Yes,Inactive,9,3,2025,OB-GYN Consultation,Consultation,First,2,0.0,Completed
+A0345,18-24,Black Sea,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0346,18-24,Marmara,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0347,18-24,Marmara,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0348,25-34,Marmara,Yes,Active,2,1,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0349,25-34,Aegean,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Second,1,7.0,Completed
+A0350,25-34,Marmara,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0351,35+,Mediterranean,Yes,Inactive,3,1,2025,Routine Check-up,Antenatal Care,Second,1,,Cancelled
+A0352,25-34,Aegean,Yes,Inactive,3,1,2025,Lab Panel,Diagnostics,Third,2,0.0,Completed
+A0353,18-24,Black Sea,Yes,Inactive,12,4,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0354,25-34,Marmara,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Second,3,0.0,Completed
+A0355,25-34,Central Anatolia,No,Active,5,2,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0356,25-34,Central Anatolia,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0357,18-24,Marmara,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0358,35+,Black Sea,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0359,25-34,Aegean,No,Active,10,4,2025,Lab Panel,Diagnostics,Second,0,,Missed
+A0360,18-24,Central Anatolia,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,Third,1,,Missed
+A0361,18-24,Central Anatolia,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0362,18-24,Central Anatolia,Yes,Active,10,4,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0363,25-34,Aegean,No,Active,2,1,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0364,35+,Mediterranean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,First,2,1.0,Completed
+A0365,25-34,Mediterranean,No,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,0,,Missed
+A0366,18-24,Central Anatolia,Yes,Inactive,2,1,2025,Lab Panel,Diagnostics,Third,2,,Cancelled
+A0367,25-34,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Second,1,5.0,Completed
+A0368,25-34,Marmara,No,Active,9,3,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0369,25-34,Unknown,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Third,3,1.0,Completed
+A0370,18-24,Black Sea,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Second,2,14.0,Rescheduled
+A0371,25-34,Central Anatolia,No,Active,11,4,2025,OB-GYN Consultation,Consultation,Second,0,0.0,Completed
+A0372,25-34,Marmara,No,Inactive,8,3,2025,OB-GYN Consultation,Consultation,Second,0,,Missed
+A0373,35+,Marmara,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Unknown,1,13.0,Rescheduled
+A0374,35+,Mediterranean,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0375,25-34,Mediterranean,No,Active,7,3,2025,OB-GYN Consultation,Consultation,First,0,,Missed
+A0376,25-34,Marmara,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Second,1,,Missed
+A0377,35+,Mediterranean,Yes,Inactive,1,1,2025,Lab Panel,Diagnostics,First,2,,Missed
+A0378,25-34,Marmara,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0379,25-34,Marmara,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0380,18-24,Mediterranean,Yes,Inactive,6,2,2025,Lab Panel,Diagnostics,First,1,,Missed
+A0381,25-34,Marmara,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0382,18-24,Marmara,Yes,Inactive,5,2,2025,Detail Ultrasound,Imaging,First,1,,Cancelled
+A0383,25-34,Aegean,Yes,Inactive,6,2,2025,OB-GYN Consultation,Consultation,First,2,,Missed
+A0384,25-34,Central Anatolia,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,3,2.0,Completed
+A0385,18-24,Aegean,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0386,25-34,Marmara,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,First,3,1.0,Completed
+A0387,25-34,Central Anatolia,No,Active,12,4,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0388,18-24,Mediterranean,No,Active,1,1,2025,Routine Check-up,Antenatal Care,Second,0,1.0,Completed
+A0389,35+,Central Anatolia,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,3,6.0,Rescheduled
+A0390,25-34,Mediterranean,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,First,3,,Missed
+A0391,25-34,Marmara,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,Second,3,0.0,Completed
+A0392,18-24,Black Sea,Yes,Inactive,11,4,2025,OB-GYN Consultation,Consultation,Third,1,,Missed
+A0393,18-24,Marmara,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0394,25-34,Marmara,Yes,Active,3,1,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0395,25-34,Marmara,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Third,1,,Cancelled
+A0396,25-34,Marmara,Yes,Inactive,10,4,2025,Detail Ultrasound,Imaging,Second,1,,Cancelled
+A0397,35+,Central Anatolia,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,3,5.0,Completed
+A0398,25-34,Aegean,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,Third,3,0.0,Completed
+A0399,25-34,Mediterranean,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0400,35+,Mediterranean,No,Active,7,3,2025,OB-GYN Consultation,Consultation,First,0,0.0,Completed
+A0401,35+,Central Anatolia,No,Active,4,2,2025,OB-GYN Consultation,Consultation,Unknown,1,,Missed
+A0402,25-34,Marmara,Yes,Active,8,3,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0403,25-34,Marmara,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0404,25-34,Marmara,Yes,Inactive,11,4,2025,Lab Panel,Diagnostics,Second,2,2.0,Completed
+A0405,18-24,Mediterranean,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,1,1.0,Completed
+A0406,25-34,Mediterranean,Yes,Inactive,6,2,2025,Detail Ultrasound,Imaging,Second,3,,Missed
+A0407,25-34,Marmara,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,First,1,1.0,Completed
+A0408,25-34,Mediterranean,Yes,Inactive,12,4,2025,OB-GYN Consultation,Consultation,First,3,,Cancelled
+A0409,25-34,Marmara,No,Inactive,3,1,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0410,25-34,Central Anatolia,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,2,8.0,Rescheduled
+A0411,25-34,Marmara,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0412,35+,Unknown,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0413,18-24,Aegean,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,First,1,2.0,Completed
+A0414,18-24,Marmara,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,Unknown,1,12.0,Rescheduled
+A0415,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Unknown,2,0.0,Completed
+A0416,18-24,Marmara,No,Active,3,1,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0417,25-34,Mediterranean,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,First,3,1.0,Completed
+A0418,25-34,Marmara,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0419,18-24,Central Anatolia,Yes,Inactive,4,2,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0420,25-34,Central Anatolia,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,Third,3,,Missed
+A0421,25-34,Aegean,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Third,3,0.0,Completed
+A0422,25-34,Marmara,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0423,18-24,Black Sea,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Third,2,3.0,Completed
+A0424,35+,Mediterranean,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0425,35+,Black Sea,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Unknown,2,0.0,Completed
+A0426,25-34,Black Sea,Yes,Inactive,6,2,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0427,25-34,Aegean,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Second,1,,Missed
+A0428,25-34,Aegean,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,3,,Cancelled
+A0429,25-34,Aegean,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,Third,1,,Missed
+A0430,35+,Mediterranean,Yes,Inactive,1,1,2025,Routine Check-up,Antenatal Care,First,2,3.0,Completed
+A0431,18-24,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0432,35+,Marmara,No,Active,3,1,2025,Routine Check-up,Antenatal Care,First,0,0.0,Completed
+A0433,18-24,Aegean,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0434,25-34,Black Sea,No,Active,1,1,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0435,25-34,Central Anatolia,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Second,3,2.0,Completed
+A0436,35+,Mediterranean,Yes,Inactive,12,4,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0437,25-34,Central Anatolia,No,Inactive,3,1,2025,Detail Ultrasound,Imaging,Unknown,1,,Missed
+A0438,18-24,Mediterranean,No,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,0,0.0,Completed
+A0439,25-34,Aegean,No,Active,11,4,2025,OB-GYN Consultation,Consultation,Third,0,,Missed
+A0440,25-34,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0441,18-24,Mediterranean,Yes,Inactive,6,2,2025,Lab Panel,Diagnostics,Second,2,,Cancelled
+A0442,25-34,Black Sea,No,Active,12,4,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0443,35+,Mediterranean,Yes,Inactive,8,3,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0444,35+,Black Sea,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,Second,1,3.0,Completed
+A0445,25-34,Marmara,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Third,3,0.0,Completed
+A0446,25-34,Aegean,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Third,1,,Cancelled
+A0447,25-34,Central Anatolia,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Third,1,,Cancelled
+A0448,35+,Marmara,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Third,2,0.0,Completed
+A0449,25-34,Central Anatolia,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Third,2,2.0,Completed
+A0450,25-34,Marmara,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,First,2,1.0,Completed
+A0451,25-34,Marmara,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0452,25-34,Mediterranean,No,Active,8,3,2025,OB-GYN Consultation,Consultation,First,0,,Missed
+A0453,18-24,Black Sea,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0454,18-24,Black Sea,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Unknown,2,0.0,Completed
+A0455,25-34,Central Anatolia,No,Active,12,4,2025,Detail Ultrasound,Imaging,Second,0,20.0,Rescheduled
+A0456,25-34,Unknown,No,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,0,0.0,Completed
+A0457,18-24,Mediterranean,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0458,25-34,Central Anatolia,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Second,3,3.0,Rescheduled
+A0459,25-34,Marmara,Yes,Inactive,5,2,2025,Routine Check-up,Antenatal Care,Third,2,,Missed
+A0460,18-24,Black Sea,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0461,25-34,Marmara,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0462,35+,Mediterranean,Yes,Active,8,3,2025,Lab Panel,Diagnostics,First,3,1.0,Completed
+A0463,35+,Marmara,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0464,18-24,Central Anatolia,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Second,2,,Cancelled
+A0465,25-34,Marmara,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,First,2,11.0,Rescheduled
+A0466,35+,Black Sea,No,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,0,0.0,Completed
+A0467,Unknown,Marmara,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,Third,1,2.0,Completed
+A0468,25-34,Aegean,No,Inactive,5,2,2025,Lab Panel,Diagnostics,Second,0,,Missed
+A0469,35+,Central Anatolia,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,2,1.0,Completed
+A0470,25-34,Aegean,Yes,Inactive,5,2,2025,Routine Check-up,Antenatal Care,Third,1,,Cancelled
+A0471,35+,Mediterranean,Yes,Inactive,12,4,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0472,25-34,Central Anatolia,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Unknown,1,0.0,Completed
+A0473,25-34,Marmara,Yes,Active,11,4,2025,Lab Panel,Diagnostics,First,2,0.0,Completed
+A0474,25-34,Aegean,Yes,Inactive,9,3,2025,Lab Panel,Diagnostics,First,1,,Missed
+A0475,35+,Aegean,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0476,25-34,Central Anatolia,Yes,Inactive,12,4,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0477,25-34,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0478,25-34,Mediterranean,No,Active,7,3,2025,Detail Ultrasound,Imaging,Second,0,,Cancelled
+A0479,35+,Central Anatolia,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0480,18-24,Mediterranean,Yes,Inactive,8,3,2025,OB-GYN Consultation,Consultation,Second,2,2.0,Completed
+A0481,25-34,Marmara,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Unknown,1,0.0,Completed
+A0482,18-24,Marmara,Yes,Inactive,11,4,2025,Routine Check-up,Antenatal Care,First,1,,Missed
+A0483,25-34,Marmara,No,Inactive,10,4,2025,Lab Panel,Diagnostics,Second,0,,Cancelled
+A0484,35+,Mediterranean,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0485,18-24,Mediterranean,Yes,Inactive,6,2,2025,Routine Check-up,Antenatal Care,Second,2,,Missed
+A0486,18-24,Mediterranean,Yes,Active,10,4,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0487,25-34,Aegean,No,Inactive,4,2,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0488,25-34,Black Sea,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,First,1,5.0,Completed
+A0489,18-24,Black Sea,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0490,25-34,Central Anatolia,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,Unknown,3,,Missed
+A0491,18-24,Marmara,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0492,25-34,Unknown,No,Active,8,3,2025,OB-GYN Consultation,Consultation,Second,0,3.0,Completed
+A0493,25-34,Central Anatolia,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,1,1.0,Completed
+A0494,25-34,Marmara,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,First,3,0.0,Completed
+A0495,18-24,Aegean,No,Active,1,1,2025,Lab Panel,Diagnostics,Second,0,,Cancelled
+A0496,35+,Mediterranean,Yes,Inactive,4,2,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0497,25-34,Black Sea,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0498,35+,Black Sea,No,Inactive,10,4,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0499,25-34,Marmara,No,Active,8,3,2025,OB-GYN Consultation,Consultation,First,0,,Missed
+A0500,18-24,Central Anatolia,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,Third,2,1.0,Completed
+A0501,25-34,Marmara,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0502,25-34,Aegean,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,First,1,18.0,Rescheduled
+A0503,25-34,Aegean,No,Active,8,3,2025,Routine Check-up,Antenatal Care,Unknown,1,,Missed
+A0504,25-34,Aegean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0505,18-24,Mediterranean,No,Active,2,1,2025,Detail Ultrasound,Imaging,Third,0,,Missed
+A0506,35+,Mediterranean,Yes,Inactive,2,1,2025,OB-GYN Consultation,Consultation,Third,1,,Missed
+A0507,25-34,Mediterranean,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,3,0.0,Completed
+A0508,25-34,Central Anatolia,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Third,3,,Cancelled
+A0509,35+,Mediterranean,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0510,25-34,Marmara,No,Active,7,3,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0511,35+,Black Sea,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0512,35+,Mediterranean,Yes,Inactive,9,3,2025,Routine Check-up,Antenatal Care,Third,3,,Missed
+A0513,25-34,Central Anatolia,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0514,Unknown,Marmara,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0515,35+,Black Sea,No,Active,10,4,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0516,25-34,Marmara,No,Active,5,2,2025,Routine Check-up,Antenatal Care,First,0,5.0,Completed
+A0517,35+,Marmara,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0518,25-34,Marmara,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Unknown,1,,Missed
+A0519,25-34,Aegean,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Unknown,1,,Cancelled
+A0520,18-24,Aegean,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,3,1.0,Completed
+A0521,25-34,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0522,35+,Central Anatolia,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0523,25-34,Mediterranean,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,First,1,,Missed
+A0524,25-34,Aegean,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Second,2,,Cancelled
+A0525,18-24,Marmara,No,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,0,7.0,Completed
+A0526,18-24,Central Anatolia,Yes,Inactive,5,2,2025,Lab Panel,Diagnostics,Third,2,,Cancelled
+A0527,35+,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,First,2,,Missed
+A0528,18-24,Black Sea,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0529,25-34,Aegean,No,Active,5,2,2025,Detail Ultrasound,Imaging,Third,0,,Missed
+A0530,25-34,Marmara,Yes,Active,8,3,2025,Lab Panel,Diagnostics,Second,1,,Missed
+A0531,25-34,Central Anatolia,No,Active,12,4,2025,Lab Panel,Diagnostics,First,0,,Cancelled
+A0532,25-34,Marmara,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,First,3,14.0,Rescheduled
+A0533,18-24,Marmara,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Unknown,1,2.0,Completed
+A0534,35+,Aegean,No,Active,3,1,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0535,35+,Central Anatolia,No,Inactive,11,4,2025,OB-GYN Consultation,Consultation,Second,0,0.0,Completed
+A0536,25-34,Marmara,Yes,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0537,35+,Aegean,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0538,25-34,Marmara,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0539,25-34,Central Anatolia,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0540,25-34,Marmara,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0541,25-34,Marmara,No,Active,12,4,2025,Detail Ultrasound,Imaging,First,0,0.0,Completed
+A0542,25-34,Marmara,No,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,0,,Cancelled
+A0543,18-24,Aegean,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,First,1,2.0,Completed
+A0544,25-34,Marmara,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0545,35+,Black Sea,No,Active,12,4,2025,Detail Ultrasound,Imaging,Unknown,0,0.0,Completed
+A0546,35+,Black Sea,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0547,25-34,Marmara,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0548,18-24,Central Anatolia,Yes,Inactive,5,2,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0549,35+,Aegean,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0550,25-34,Black Sea,Yes,Inactive,4,2,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0551,18-24,Marmara,No,Active,10,4,2025,OB-GYN Consultation,Consultation,Third,0,,Missed
+A0552,18-24,Mediterranean,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Third,1,1.0,Completed
+A0553,18-24,Central Anatolia,Yes,Inactive,3,1,2025,Detail Ultrasound,Imaging,Second,1,,Cancelled
+A0554,25-34,Central Anatolia,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Second,1,1.0,Completed
+A0555,35+,Aegean,Yes,Active,12,4,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0556,35+,Mediterranean,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,2,0.0,Completed
+A0557,25-34,Marmara,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0558,25-34,Aegean,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0559,25-34,Unknown,No,Active,10,4,2025,OB-GYN Consultation,Consultation,First,0,0.0,Completed
+A0560,18-24,Marmara,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0561,18-24,Marmara,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0562,18-24,Mediterranean,Yes,Active,12,4,2025,Lab Panel,Diagnostics,First,2,0.0,Completed
+A0563,18-24,Central Anatolia,Yes,Inactive,4,2,2025,Routine Check-up,Antenatal Care,Third,3,,Missed
+A0564,25-34,Black Sea,No,Active,11,4,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0565,25-34,Marmara,No,Active,10,4,2025,OB-GYN Consultation,Consultation,First,0,1.0,Completed
+A0566,18-24,Black Sea,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,First,1,1.0,Completed
+A0567,35+,Central Anatolia,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,First,3,1.0,Completed
+A0568,25-34,Aegean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0569,25-34,Central Anatolia,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Unknown,2,0.0,Completed
+A0570,25-34,Aegean,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0571,25-34,Mediterranean,No,Active,2,1,2025,Detail Ultrasound,Imaging,Second,0,2.0,Completed
+A0572,25-34,Mediterranean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0573,25-34,Aegean,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Unknown,1,0.0,Completed
+A0574,25-34,Aegean,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Third,1,,Missed
+A0575,18-24,Black Sea,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0576,35+,Aegean,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0577,35+,Aegean,Yes,Inactive,7,3,2025,Routine Check-up,Antenatal Care,Second,2,1.0,Completed
+A0578,25-34,Marmara,Yes,Inactive,7,3,2025,OB-GYN Consultation,Consultation,Second,3,4.0,Rescheduled
+A0579,25-34,Unknown,No,Active,7,3,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0580,35+,Unknown,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Second,2,,Cancelled
+A0581,25-34,Marmara,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0582,35+,Marmara,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Second,2,3.0,Completed
+A0583,25-34,Marmara,Yes,Inactive,11,4,2025,Routine Check-up,Antenatal Care,Second,3,0.0,Completed
+A0584,25-34,Central Anatolia,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,2,0.0,Completed
+A0585,25-34,Aegean,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Third,2,,Cancelled
+A0586,25-34,Marmara,Yes,Inactive,6,2,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0587,18-24,Aegean,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0588,25-34,Marmara,No,Active,3,1,2025,Detail Ultrasound,Imaging,First,0,0.0,Completed
+A0589,25-34,Aegean,No,Active,9,3,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0590,18-24,Aegean,No,Active,5,2,2025,Detail Ultrasound,Imaging,Unknown,0,0.0,Completed
+A0591,25-34,Aegean,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0592,18-24,Marmara,Yes,Inactive,8,3,2025,Lab Panel,Diagnostics,First,3,,Missed
+A0593,25-34,Mediterranean,No,Active,5,2,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0594,35+,Black Sea,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,First,2,1.0,Completed
+A0595,25-34,Marmara,No,Active,9,3,2025,Detail Ultrasound,Imaging,First,0,0.0,Completed
+A0596,35+,Central Anatolia,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,First,2,1.0,Completed
+A0597,18-24,Central Anatolia,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Second,2,1.0,Completed
+A0598,35+,Aegean,No,Inactive,3,1,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0599,35+,Marmara,Yes,Active,7,3,2025,Lab Panel,Diagnostics,First,2,,Missed
+A0600,35+,Central Anatolia,No,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,0,,Cancelled
+A0601,18-24,Black Sea,No,Active,1,1,2025,Detail Ultrasound,Imaging,Second,0,0.0,Completed
+A0602,18-24,Marmara,No,Active,1,1,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0603,25-34,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,First,2,0.0,Completed
+A0604,25-34,Marmara,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,Unknown,3,7.0,Completed
+A0605,35+,Central Anatolia,Yes,Inactive,11,4,2025,Detail Ultrasound,Imaging,Third,3,,Cancelled
+A0606,35+,Aegean,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,2,,Missed
+A0607,25-34,Marmara,No,Inactive,5,2,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0608,25-34,Marmara,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0609,25-34,Black Sea,Yes,Active,8,3,2025,Lab Panel,Diagnostics,First,2,,Missed
+A0610,35+,Marmara,No,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Unknown,0,,Cancelled
+A0611,25-34,Marmara,Yes,Inactive,8,3,2025,Routine Check-up,Antenatal Care,Second,2,,Cancelled
+A0612,25-34,Aegean,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0613,35+,Mediterranean,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0614,25-34,Central Anatolia,Yes,Active,8,3,2025,Lab Panel,Diagnostics,First,3,1.0,Completed
+A0615,25-34,Black Sea,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,Unknown,3,0.0,Completed
+A0616,25-34,Central Anatolia,No,Active,1,1,2025,Routine Check-up,Antenatal Care,Second,0,1.0,Completed
+A0617,25-34,Mediterranean,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Second,3,1.0,Completed
+A0618,18-24,Central Anatolia,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0619,25-34,Mediterranean,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0620,25-34,Aegean,No,Active,8,3,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0621,25-34,Central Anatolia,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,First,2,2.0,Completed
+A0622,25-34,Marmara,No,Active,7,3,2025,OB-GYN Consultation,Consultation,First,0,0.0,Completed
+A0623,25-34,Aegean,No,Inactive,9,3,2025,Detail Ultrasound,Imaging,Third,0,,Missed
+A0624,25-34,Black Sea,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0625,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,3,2.0,Completed
+A0626,18-24,Mediterranean,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Unknown,2,2.0,Completed
+A0627,25-34,Aegean,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,2,0.0,Completed
+A0628,25-34,Marmara,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0629,18-24,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0630,35+,Black Sea,Yes,Active,10,4,2025,Routine Check-up,Antenatal Care,Third,3,3.0,Completed
+A0631,18-24,Mediterranean,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Third,3,,Missed
+A0632,18-24,Marmara,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Second,2,,Missed
+A0633,25-34,Central Anatolia,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0634,18-24,Marmara,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0635,25-34,Central Anatolia,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0636,25-34,Aegean,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Unknown,3,5.0,Completed
+A0637,18-24,Mediterranean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0638,35+,Mediterranean,No,Active,12,4,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0639,18-24,Aegean,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,Third,2,0.0,Completed
+A0640,25-34,Central Anatolia,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Third,2,0.0,Completed
+A0641,18-24,Unknown,Yes,Inactive,9,3,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0642,25-34,Mediterranean,Yes,Inactive,6,2,2025,OB-GYN Consultation,Consultation,First,1,2.0,Completed
+A0643,18-24,Aegean,No,Inactive,3,1,2025,Routine Check-up,Antenatal Care,Third,0,,Missed
+A0644,25-34,Central Anatolia,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Second,3,,Missed
+A0645,Unknown,Marmara,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0646,18-24,Central Anatolia,Yes,Inactive,2,1,2025,Lab Panel,Diagnostics,First,1,,Missed
+A0647,25-34,Mediterranean,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Second,3,,Cancelled
+A0648,35+,Marmara,No,Active,8,3,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0649,35+,Central Anatolia,Yes,Inactive,8,3,2025,Routine Check-up,Antenatal Care,Third,3,,Cancelled
+A0650,25-34,Mediterranean,Yes,Active,7,3,2025,Lab Panel,Diagnostics,First,1,0.0,Completed
+A0651,18-24,Mediterranean,Yes,Active,3,1,2025,Lab Panel,Diagnostics,First,1,5.0,Completed
+A0652,25-34,Central Anatolia,Yes,Active,10,4,2025,Lab Panel,Diagnostics,First,2,,Missed
+A0653,25-34,Aegean,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,1,,Missed
+A0654,25-34,Aegean,No,Active,3,1,2025,Lab Panel,Diagnostics,Third,0,,Cancelled
+A0655,25-34,Unknown,Yes,Inactive,7,3,2025,Lab Panel,Diagnostics,First,3,,Missed
+A0656,35+,Black Sea,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0657,25-34,Mediterranean,No,Active,10,4,2025,Detail Ultrasound,Imaging,Unknown,0,,Missed
+A0658,25-34,Black Sea,Yes,Active,9,3,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0659,18-24,Central Anatolia,Yes,Inactive,11,4,2025,Routine Check-up,Antenatal Care,Third,2,,Missed
+A0660,25-34,Mediterranean,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Second,1,7.0,Completed
+A0661,25-34,Central Anatolia,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0662,25-34,Central Anatolia,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Second,2,,Cancelled
+A0663,Unknown,Central Anatolia,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,First,3,0.0,Completed
+A0664,35+,Mediterranean,Yes,Inactive,1,1,2025,Lab Panel,Diagnostics,First,1,,Missed
+A0665,35+,Mediterranean,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0666,25-34,Marmara,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Second,3,0.0,Completed
+A0667,18-24,Aegean,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Third,2,,Cancelled
+A0668,18-24,Marmara,No,Active,11,4,2025,Lab Panel,Diagnostics,Unknown,0,0.0,Completed
+A0669,25-34,Central Anatolia,Yes,Inactive,12,4,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0670,25-34,Mediterranean,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,3,17.0,Rescheduled
+A0671,18-24,Central Anatolia,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,First,1,,Cancelled
+A0672,25-34,Black Sea,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Third,3,1.0,Completed
+A0673,35+,Mediterranean,No,Active,12,4,2025,Routine Check-up,Antenatal Care,Second,0,7.0,Completed
+A0674,35+,Mediterranean,Yes,Inactive,12,4,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0675,25-34,Black Sea,Yes,Inactive,11,4,2025,OB-GYN Consultation,Consultation,First,1,,Cancelled
+A0676,25-34,Mediterranean,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Second,1,7.0,Completed
+A0677,25-34,Mediterranean,Yes,Active,4,2,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0678,35+,Black Sea,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,First,3,,Cancelled
+A0679,18-24,Central Anatolia,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Unknown,3,0.0,Completed
+A0680,35+,Aegean,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Third,2,6.0,Rescheduled
+A0681,25-34,Mediterranean,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Third,3,,Cancelled
+A0682,25-34,Central Anatolia,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,First,1,16.0,Rescheduled
+A0683,25-34,Marmara,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0684,18-24,Marmara,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Third,2,2.0,Completed
+A0685,35+,Unknown,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Third,2,0.0,Completed
+A0686,25-34,Marmara,Yes,Inactive,12,4,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0687,35+,Central Anatolia,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,First,2,0.0,Completed
+A0688,25-34,Aegean,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,Second,3,,Cancelled
+A0689,35+,Mediterranean,Yes,Inactive,6,2,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0690,25-34,Central Anatolia,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0691,25-34,Central Anatolia,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0692,35+,Central Anatolia,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0693,35+,Unknown,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0694,25-34,Marmara,No,Active,8,3,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0695,18-24,Marmara,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0696,25-34,Marmara,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0697,25-34,Marmara,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,Third,1,0.0,Completed
+A0698,35+,Central Anatolia,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,First,1,3.0,Completed
+A0699,25-34,Marmara,No,Active,1,1,2025,Detail Ultrasound,Imaging,First,0,0.0,Completed
+A0700,25-34,Aegean,No,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,0,2.0,Completed
+A0701,Unknown,Central Anatolia,No,Active,2,1,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0702,25-34,Black Sea,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,Second,3,0.0,Completed
+A0703,18-24,Marmara,Yes,Inactive,11,4,2025,OB-GYN Consultation,Consultation,First,3,,Cancelled
+A0704,35+,Marmara,Yes,Active,11,4,2025,Lab Panel,Diagnostics,Third,3,1.0,Completed
+A0705,25-34,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,2,,Missed
+A0706,25-34,Central Anatolia,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0707,25-34,Black Sea,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Second,3,0.0,Completed
+A0708,18-24,Aegean,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0709,25-34,Central Anatolia,No,Inactive,7,3,2025,OB-GYN Consultation,Consultation,Third,0,0.0,Completed
+A0710,25-34,Marmara,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,First,1,1.0,Completed
+A0711,25-34,Central Anatolia,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,First,3,20.0,Rescheduled
+A0712,25-34,Aegean,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,3,,Missed
+A0713,18-24,Marmara,Yes,Inactive,4,2,2025,Lab Panel,Diagnostics,First,3,,Missed
+A0714,25-34,Marmara,No,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,0,,Missed
+A0715,25-34,Marmara,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0716,25-34,Marmara,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Second,3,,Missed
+A0717,18-24,Marmara,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Unknown,3,21.0,Rescheduled
+A0718,18-24,Aegean,No,Active,7,3,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0719,18-24,Aegean,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0720,25-34,Central Anatolia,Yes,Inactive,4,2,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0721,25-34,Aegean,No,Active,7,3,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0722,25-34,Black Sea,Yes,Inactive,4,2,2025,Detail Ultrasound,Imaging,First,3,,Cancelled
+A0723,25-34,Marmara,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0724,18-24,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,3,0.0,Completed
+A0725,25-34,Marmara,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Second,3,1.0,Completed
+A0726,25-34,Central Anatolia,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Second,2,,Missed
+A0727,25-34,Marmara,No,Active,4,2,2025,Routine Check-up,Antenatal Care,Third,0,,Cancelled
+A0728,25-34,Central Anatolia,No,Active,9,3,2025,Routine Check-up,Antenatal Care,Third,0,,Missed
+A0729,18-24,Aegean,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0730,18-24,Central Anatolia,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,First,3,1.0,Completed
+A0731,35+,Black Sea,No,Active,8,3,2025,Detail Ultrasound,Imaging,Third,0,2.0,Completed
+A0732,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,3,1.0,Completed
+A0733,35+,Marmara,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,2,1.0,Completed
+A0734,35+,Aegean,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,1,2.0,Completed
+A0735,25-34,Black Sea,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,2,9.0,Rescheduled
+A0736,25-34,Marmara,No,Inactive,1,1,2025,Detail Ultrasound,Imaging,Third,0,,Missed
+A0737,25-34,Marmara,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Unknown,2,0.0,Completed
+A0738,25-34,Black Sea,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0739,25-34,Aegean,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Unknown,3,,Missed
+A0740,25-34,Black Sea,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,Unknown,3,,Cancelled
+A0741,25-34,Aegean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,First,2,0.0,Completed
+A0742,35+,Aegean,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0743,25-34,Central Anatolia,Yes,Inactive,4,2,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0744,35+,Aegean,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0745,25-34,Black Sea,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,First,1,,Cancelled
+A0746,25-34,Marmara,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0747,25-34,Marmara,Yes,Inactive,3,1,2025,Detail Ultrasound,Imaging,First,1,,Cancelled
+A0748,18-24,Central Anatolia,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0749,25-34,Marmara,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,2,15.0,Rescheduled
+A0750,25-34,Marmara,Yes,Inactive,9,3,2025,Lab Panel,Diagnostics,Third,1,,Missed
+A0751,25-34,Marmara,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0752,25-34,Marmara,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Third,1,3.0,Completed
+A0753,25-34,Mediterranean,No,Active,7,3,2025,Lab Panel,Diagnostics,Unknown,0,7.0,Completed
+A0754,18-24,Aegean,No,Inactive,3,1,2025,Lab Panel,Diagnostics,Unknown,0,,Missed
+A0755,25-34,Central Anatolia,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Second,2,,Missed
+A0756,25-34,Marmara,Yes,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Second,1,,Cancelled
+A0757,18-24,Marmara,No,Active,11,4,2025,Detail Ultrasound,Imaging,First,0,,Missed
+A0758,18-24,Aegean,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Second,1,3.0,Completed
+A0759,25-34,Aegean,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Second,1,,Cancelled
+A0760,18-24,Aegean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0761,25-34,Marmara,No,Inactive,8,3,2025,Routine Check-up,Antenatal Care,Third,0,,Cancelled
+A0762,25-34,Black Sea,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0763,25-34,Central Anatolia,Yes,Active,7,3,2025,OB-GYN Consultation,Consultation,Unknown,1,,Cancelled
+A0764,18-24,Mediterranean,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0765,18-24,Aegean,Yes,Inactive,1,1,2025,OB-GYN Consultation,Consultation,Third,1,0.0,Completed
+A0766,25-34,Central Anatolia,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,0,,Missed
+A0767,35+,Aegean,No,Active,12,4,2025,Detail Ultrasound,Imaging,Unknown,0,7.0,Completed
+A0768,25-34,Central Anatolia,No,Active,7,3,2025,Lab Panel,Diagnostics,Third,1,,Missed
+A0769,25-34,Marmara,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Unknown,3,3.0,Completed
+A0770,25-34,Central Anatolia,No,Active,7,3,2025,OB-GYN Consultation,Consultation,First,1,,Cancelled
+A0771,25-34,Central Anatolia,No,Inactive,11,4,2025,Lab Panel,Diagnostics,Second,1,5.0,Completed
+A0772,25-34,Marmara,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Second,3,,Cancelled
+A0773,35+,Mediterranean,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,Second,3,7.0,Completed
+A0774,35+,Marmara,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Third,3,1.0,Completed
+A0775,18-24,Mediterranean,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,Unknown,1,,Missed
+A0776,25-34,Marmara,Yes,Active,10,4,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0777,25-34,Black Sea,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,Third,3,,Missed
+A0778,18-24,Marmara,Yes,Active,4,2,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0779,35+,Marmara,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0780,35+,Central Anatolia,No,Active,6,2,2025,Lab Panel,Diagnostics,Unknown,0,,Missed
+A0781,25-34,Central Anatolia,No,Active,1,1,2025,Detail Ultrasound,Imaging,First,0,0.0,Completed
+A0782,18-24,Marmara,No,Active,5,2,2025,Lab Panel,Diagnostics,First,0,2.0,Completed
+A0783,25-34,Marmara,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0784,25-34,Marmara,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Third,1,,Cancelled
+A0785,25-34,Central Anatolia,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Third,1,,Missed
+A0786,18-24,Central Anatolia,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Third,3,1.0,Completed
+A0787,35+,Black Sea,No,Active,6,2,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0788,25-34,Marmara,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Third,2,3.0,Completed
+A0789,25-34,Marmara,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,Second,1,,Cancelled
+A0790,18-24,Central Anatolia,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,Unknown,1,0.0,Completed
+A0791,25-34,Central Anatolia,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0792,25-34,Marmara,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Third,3,,Missed
+A0793,18-24,Central Anatolia,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0794,35+,Marmara,Yes,Active,2,1,2025,Lab Panel,Diagnostics,First,2,7.0,Completed
+A0795,18-24,Unknown,Yes,Inactive,10,4,2025,Routine Check-up,Antenatal Care,Second,1,,Cancelled
+A0796,25-34,Marmara,Yes,Active,10,4,2025,Lab Panel,Diagnostics,First,3,,Missed
+A0797,25-34,Marmara,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,First,2,2.0,Completed
+A0798,25-34,Central Anatolia,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0799,18-24,Mediterranean,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,First,2,1.0,Completed
+A0800,35+,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0801,25-34,Black Sea,Yes,Inactive,4,2,2025,Detail Ultrasound,Imaging,Second,3,,Missed
+A0802,35+,Aegean,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0803,25-34,Marmara,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,First,1,,Missed
+A0804,25-34,Marmara,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0805,25-34,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,First,2,0.0,Completed
+A0806,18-24,Black Sea,No,Active,4,2,2025,Detail Ultrasound,Imaging,Third,0,7.0,Completed
+A0807,18-24,Aegean,No,Inactive,6,2,2025,Detail Ultrasound,Imaging,Second,0,,Cancelled
+A0808,25-34,Aegean,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,2,8.0,Rescheduled
+A0809,25-34,Marmara,No,Active,3,1,2025,Lab Panel,Diagnostics,Second,0,1.0,Completed
+A0810,25-34,Marmara,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0811,25-34,Black Sea,No,Active,7,3,2025,Detail Ultrasound,Imaging,Second,0,,Missed
+A0812,25-34,Marmara,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Second,2,2.0,Completed
+A0813,Unknown,Central Anatolia,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,First,2,2.0,Completed
+A0814,18-24,Marmara,No,Active,9,3,2025,Detail Ultrasound,Imaging,Second,0,,Missed
+A0815,35+,Central Anatolia,No,Active,1,1,2025,Detail Ultrasound,Imaging,Third,0,,Missed
+A0816,35+,Mediterranean,No,Active,3,1,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0817,25-34,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0818,18-24,Central Anatolia,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,Third,2,0.0,Completed
+A0819,35+,Central Anatolia,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,Unknown,2,,Cancelled
+A0820,25-34,Central Anatolia,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0821,18-24,Central Anatolia,No,Active,4,2,2025,Routine Check-up,Antenatal Care,Second,0,0.0,Completed
+A0822,25-34,Central Anatolia,Yes,Inactive,7,3,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0823,25-34,Marmara,Yes,Active,7,3,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0824,25-34,Central Anatolia,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Third,2,5.0,Completed
+A0825,18-24,Central Anatolia,Yes,Inactive,3,1,2025,Lab Panel,Diagnostics,Third,2,,Cancelled
+A0826,25-34,Black Sea,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,First,1,1.0,Completed
+A0827,25-34,Black Sea,No,Active,1,1,2025,Lab Panel,Diagnostics,Unknown,0,0.0,Completed
+A0828,18-24,Marmara,No,Inactive,2,1,2025,Detail Ultrasound,Imaging,First,0,16.0,Rescheduled
+A0829,25-34,Black Sea,Yes,Inactive,10,4,2025,Detail Ultrasound,Imaging,First,1,,Missed
+A0830,25-34,Central Anatolia,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0831,35+,Aegean,Yes,Inactive,8,3,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0832,25-34,Black Sea,No,Active,12,4,2025,OB-GYN Consultation,Consultation,Unknown,0,0.0,Completed
+A0833,18-24,Central Anatolia,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0834,18-24,Black Sea,Yes,Active,12,4,2025,Routine Check-up,Antenatal Care,Third,2,,Missed
+A0835,25-34,Aegean,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0836,35+,Marmara,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,First,3,0.0,Completed
+A0837,25-34,Marmara,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,First,3,7.0,Completed
+A0838,25-34,Central Anatolia,Yes,Inactive,8,3,2025,Lab Panel,Diagnostics,First,1,0.0,Completed
+A0839,18-24,Mediterranean,Yes,Inactive,2,1,2025,Routine Check-up,Antenatal Care,Unknown,2,,Missed
+A0840,35+,Marmara,No,Inactive,9,3,2025,Routine Check-up,Antenatal Care,First,0,,Cancelled
+A0841,18-24,Mediterranean,Yes,Inactive,1,1,2025,Detail Ultrasound,Imaging,Second,3,1.0,Completed
+A0842,25-34,Central Anatolia,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0843,25-34,Mediterranean,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,1,0.0,Completed
+A0844,18-24,Aegean,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0845,25-34,Central Anatolia,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Third,2,7.0,Completed
+A0846,18-24,Marmara,Yes,Inactive,12,4,2025,Routine Check-up,Antenatal Care,Third,3,,Cancelled
+A0847,25-34,Central Anatolia,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0848,25-34,Central Anatolia,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,First,1,2.0,Completed
+A0849,18-24,Black Sea,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0850,25-34,Marmara,Yes,Active,11,4,2025,Lab Panel,Diagnostics,First,3,0.0,Completed
+A0851,25-34,Marmara,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Second,3,,Missed
+A0852,18-24,Marmara,No,Active,11,4,2025,OB-GYN Consultation,Consultation,First,0,,Missed
+A0853,25-34,Aegean,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Third,3,3.0,Completed
+A0854,18-24,Black Sea,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,First,1,,Missed
+A0855,25-34,Marmara,Yes,Inactive,8,3,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0856,35+,Marmara,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Unknown,1,,Cancelled
+A0857,25-34,Central Anatolia,Yes,Active,5,2,2025,Routine Check-up,Antenatal Care,Unknown,1,0.0,Completed
+A0858,18-24,Marmara,Yes,Active,9,3,2025,Detail Ultrasound,Imaging,First,2,0.0,Completed
+A0859,35+,Marmara,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Third,2,,Missed
+A0860,25-34,Central Anatolia,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
+A0861,18-24,Black Sea,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,First,1,0.0,Completed
+A0862,18-24,Black Sea,No,Active,9,3,2025,OB-GYN Consultation,Consultation,Second,0,,Missed
+A0863,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0864,35+,Aegean,Yes,Inactive,5,2,2025,Detail Ultrasound,Imaging,Third,1,,Missed
+A0865,25-34,Black Sea,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,First,1,,Missed
+A0866,25-34,Unknown,Yes,Active,4,2,2025,Lab Panel,Diagnostics,First,3,1.0,Completed
+A0867,18-24,Central Anatolia,Yes,Inactive,2,1,2025,OB-GYN Consultation,Consultation,First,1,,Missed
+A0868,18-24,Central Anatolia,Yes,Inactive,10,4,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0869,25-34,Aegean,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0870,35+,Mediterranean,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0871,18-24,Black Sea,Yes,Inactive,8,3,2025,OB-GYN Consultation,Consultation,Third,2,7.0,Completed
+A0872,25-34,Central Anatolia,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,First,3,5.0,Rescheduled
+A0873,35+,Central Anatolia,Yes,Active,3,1,2025,Lab Panel,Diagnostics,Third,2,0.0,Completed
+A0874,25-34,Mediterranean,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,First,1,0.0,Completed
+A0875,25-34,Unknown,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0876,25-34,Aegean,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,2,5.0,Completed
+A0877,25-34,Marmara,Yes,Inactive,12,4,2025,OB-GYN Consultation,Consultation,Unknown,3,,Cancelled
+A0878,18-24,Marmara,Yes,Inactive,7,3,2025,Routine Check-up,Antenatal Care,Second,1,0.0,Completed
+A0879,18-24,Marmara,Yes,Active,4,2,2025,Routine Check-up,Antenatal Care,Unknown,3,,Missed
+A0880,18-24,Black Sea,Yes,Inactive,3,1,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0881,25-34,Central Anatolia,Yes,Active,11,4,2025,Lab Panel,Diagnostics,First,3,18.0,Rescheduled
+A0882,25-34,Marmara,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,Second,1,,Cancelled
+A0883,18-24,Black Sea,No,Active,12,4,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0884,25-34,Central Anatolia,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Unknown,2,0.0,Completed
+A0885,35+,Central Anatolia,Yes,Inactive,11,4,2025,Lab Panel,Diagnostics,Second,3,0.0,Completed
+A0886,25-34,Marmara,No,Active,5,2,2025,Routine Check-up,Antenatal Care,Third,0,,Missed
+A0887,18-24,Black Sea,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,Second,3,,Missed
+A0888,35+,Aegean,Yes,Active,4,2,2025,Lab Panel,Diagnostics,First,2,,Cancelled
+A0889,35+,Aegean,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0890,25-34,Central Anatolia,No,Inactive,6,2,2025,Detail Ultrasound,Imaging,Third,0,0.0,Completed
+A0891,25-34,Black Sea,Yes,Active,1,1,2025,Detail Ultrasound,Imaging,First,2,,Missed
+A0892,25-34,Marmara,Yes,Inactive,2,1,2025,Routine Check-up,Antenatal Care,First,2,,Cancelled
+A0893,18-24,Marmara,Yes,Active,2,1,2025,Detail Ultrasound,Imaging,Third,2,0.0,Completed
+A0894,25-34,Black Sea,Yes,Active,8,3,2025,Detail Ultrasound,Imaging,Unknown,2,2.0,Completed
+A0895,25-34,Marmara,Yes,Active,10,4,2025,Routine Check-up,Antenatal Care,Third,3,1.0,Completed
+A0896,25-34,Mediterranean,No,Active,9,3,2025,Lab Panel,Diagnostics,Unknown,0,,Cancelled
+A0897,Unknown,Marmara,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Unknown,3,0.0,Completed
+A0898,35+,Aegean,Yes,Inactive,4,2,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0899,25-34,Black Sea,Yes,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,2,0.0,Completed
+A0900,18-24,Black Sea,No,Active,6,2,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0901,25-34,Aegean,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Second,2,1.0,Completed
+A0902,35+,Black Sea,No,Active,2,1,2025,Routine Check-up,Antenatal Care,Third,0,5.0,Completed
+A0903,Unknown,Central Anatolia,No,Active,9,3,2025,Routine Check-up,Antenatal Care,Second,0,,Missed
+A0904,25-34,Central Anatolia,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0905,35+,Black Sea,Yes,Active,7,3,2025,Lab Panel,Diagnostics,First,2,3.0,Completed
+A0906,25-34,Mediterranean,No,Active,8,3,2025,Detail Ultrasound,Imaging,First,0,2.0,Completed
+A0907,25-34,Black Sea,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,Second,2,0.0,Completed
+A0908,35+,Mediterranean,Yes,Inactive,11,4,2025,Lab Panel,Diagnostics,First,2,,Cancelled
+A0909,25-34,Mediterranean,Yes,Active,3,1,2025,Detail Ultrasound,Imaging,First,2,2.0,Completed
+A0910,25-34,Marmara,No,Active,4,2,2025,Detail Ultrasound,Imaging,Unknown,0,0.0,Completed
+A0911,25-34,Central Anatolia,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Second,2,0.0,Completed
+A0912,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,2,,Missed
+A0913,25-34,Aegean,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Unknown,1,6.0,Rescheduled
+A0914,25-34,Central Anatolia,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,Second,2,3.0,Completed
+A0915,18-24,Marmara,Yes,Active,11,4,2025,Lab Panel,Diagnostics,First,2,3.0,Completed
+A0916,25-34,Mediterranean,No,Active,4,2,2025,Detail Ultrasound,Imaging,Second,0,,Missed
+A0917,25-34,Black Sea,No,Active,11,4,2025,OB-GYN Consultation,Consultation,Second,0,,Missed
+A0918,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Second,1,0.0,Completed
+A0919,35+,Central Anatolia,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,First,2,,Cancelled
+A0920,18-24,Aegean,Yes,Active,11,4,2025,OB-GYN Consultation,Consultation,Third,2,,Missed
+A0921,25-34,Central Anatolia,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,2,,Missed
+A0922,35+,Marmara,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,First,2,0.0,Completed
+A0923,18-24,Aegean,Yes,Active,8,3,2025,Routine Check-up,Antenatal Care,Second,3,2.0,Completed
+A0924,25-34,Central Anatolia,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Second,3,,Missed
+A0925,18-24,Black Sea,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,Second,3,0.0,Completed
+A0926,18-24,Central Anatolia,No,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,0,0.0,Completed
+A0927,25-34,Unknown,No,Active,2,1,2025,Detail Ultrasound,Imaging,Second,0,,Missed
+A0928,25-34,Marmara,Yes,Active,11,4,2025,Routine Check-up,Antenatal Care,Second,2,,Missed
+A0929,18-24,Mediterranean,Yes,Active,5,2,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0930,25-34,Marmara,Yes,Active,10,4,2025,OB-GYN Consultation,Consultation,First,2,,Cancelled
+A0931,35+,Aegean,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Second,2,1.0,Completed
+A0932,25-34,Marmara,Yes,Active,6,2,2025,Routine Check-up,Antenatal Care,Second,2,1.0,Completed
+A0933,25-34,Marmara,Yes,Active,2,1,2025,OB-GYN Consultation,Consultation,Unknown,1,0.0,Completed
+A0934,25-34,Mediterranean,Yes,Active,4,2,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0935,25-34,Central Anatolia,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,Third,1,11.0,Rescheduled
+A0936,35+,Black Sea,Yes,Active,3,1,2025,OB-GYN Consultation,Consultation,Third,2,3.0,Completed
+A0937,35+,Mediterranean,Yes,Active,9,3,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0938,25-34,Marmara,Yes,Active,6,2,2025,Detail Ultrasound,Imaging,First,1,1.0,Completed
+A0939,25-34,Central Anatolia,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Unknown,2,2.0,Completed
+A0940,25-34,Marmara,Yes,Active,6,2,2025,OB-GYN Consultation,Consultation,Third,3,,Missed
+A0941,25-34,Black Sea,No,Active,11,4,2025,Lab Panel,Diagnostics,Unknown,0,0.0,Completed
+A0942,25-34,Mediterranean,No,Active,2,1,2025,Routine Check-up,Antenatal Care,First,0,,Missed
+A0943,18-24,Mediterranean,Yes,Active,8,3,2025,Lab Panel,Diagnostics,Third,3,0.0,Completed
+A0944,18-24,Marmara,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0945,18-24,Mediterranean,Yes,Active,11,4,2025,Detail Ultrasound,Imaging,Second,3,0.0,Completed
+A0946,18-24,Central Anatolia,Yes,Inactive,1,1,2025,Detail Ultrasound,Imaging,First,3,,Missed
+A0947,18-24,Aegean,Yes,Active,2,1,2025,Lab Panel,Diagnostics,Second,3,,Missed
+A0948,18-24,Aegean,No,Active,12,4,2025,OB-GYN Consultation,Consultation,Second,0,,Missed
+A0949,18-24,Aegean,Yes,Active,12,4,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0950,35+,Aegean,Yes,Active,1,1,2025,Lab Panel,Diagnostics,Second,1,0.0,Completed
+A0951,18-24,Black Sea,No,Active,9,3,2025,Lab Panel,Diagnostics,Second,0,,Cancelled
+A0952,18-24,Marmara,No,Active,9,3,2025,OB-GYN Consultation,Consultation,Third,0,2.0,Completed
+A0953,18-24,Aegean,Yes,Active,6,2,2025,Lab Panel,Diagnostics,Second,2,0.0,Completed
+A0954,25-34,Aegean,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,Third,3,,Cancelled
+A0955,35+,Marmara,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,First,1,,Missed
+A0956,35+,Mediterranean,Yes,Inactive,2,1,2025,Lab Panel,Diagnostics,Second,3,0.0,Completed
+A0957,25-34,Marmara,Yes,Inactive,9,3,2025,Lab Panel,Diagnostics,Unknown,2,3.0,Completed
+A0958,35+,Mediterranean,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,First,3,,Missed
+A0959,25-34,Marmara,Yes,Active,1,1,2025,OB-GYN Consultation,Consultation,Second,2,1.0,Completed
+A0960,25-34,Unknown,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Second,2,0.0,Completed
+A0961,25-34,Unknown,No,Active,8,3,2025,Lab Panel,Diagnostics,Second,0,0.0,Completed
+A0962,18-24,Marmara,Yes,Active,5,2,2025,Detail Ultrasound,Imaging,Unknown,2,0.0,Completed
+A0963,25-34,Black Sea,Yes,Active,12,4,2025,OB-GYN Consultation,Consultation,First,1,3.0,Completed
+A0964,35+,Marmara,No,Active,6,2,2025,Lab Panel,Diagnostics,Third,0,,Missed
+A0965,18-24,Central Anatolia,No,Inactive,2,1,2025,Detail Ultrasound,Imaging,Second,0,0.0,Completed
+A0966,25-34,Marmara,No,Inactive,12,4,2025,Detail Ultrasound,Imaging,Second,0,0.0,Completed
+A0967,25-34,Central Anatolia,Yes,Inactive,10,4,2025,Lab Panel,Diagnostics,First,1,,Cancelled
+A0968,25-34,Aegean,Yes,Active,7,3,2025,Detail Ultrasound,Imaging,Second,3,3.0,Completed
+A0969,18-24,Unknown,Yes,Inactive,8,3,2025,Lab Panel,Diagnostics,Third,1,0.0,Completed
+A0970,25-34,Central Anatolia,Yes,Active,5,2,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0971,25-34,Unknown,No,Active,10,4,2025,Detail Ultrasound,Imaging,Second,0,,Missed
+A0972,25-34,Central Anatolia,Yes,Inactive,1,1,2025,OB-GYN Consultation,Consultation,Second,1,0.0,Completed
+A0973,25-34,Marmara,No,Inactive,8,3,2025,Detail Ultrasound,Imaging,First,0,,Missed
+A0974,25-34,Marmara,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Third,2,2.0,Completed
+A0975,25-34,Central Anatolia,No,Active,12,4,2025,Routine Check-up,Antenatal Care,First,0,1.0,Completed
+A0976,18-24,Mediterranean,Yes,Inactive,9,3,2025,Routine Check-up,Antenatal Care,Unknown,2,,Missed
+A0977,18-24,Central Anatolia,No,Inactive,5,2,2025,Lab Panel,Diagnostics,First,0,,Missed
+A0978,35+,Aegean,No,Inactive,7,3,2025,Lab Panel,Diagnostics,First,0,0.0,Completed
+A0979,18-24,Marmara,Yes,Active,12,4,2025,Detail Ultrasound,Imaging,Second,1,1.0,Completed
+A0980,25-34,Black Sea,No,Active,3,1,2025,Lab Panel,Diagnostics,Third,0,0.0,Completed
+A0981,35+,Black Sea,Yes,Active,8,3,2025,Lab Panel,Diagnostics,Second,3,5.0,Completed
+A0982,35+,Central Anatolia,Yes,Inactive,10,4,2025,OB-GYN Consultation,Consultation,Second,2,,Missed
+A0983,18-24,Mediterranean,Yes,Inactive,2,1,2025,Detail Ultrasound,Imaging,First,2,,Cancelled
+A0984,35+,Unknown,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,2,5.0,Completed
+A0985,35+,Aegean,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0986,18-24,Central Anatolia,Yes,Active,10,4,2025,Detail Ultrasound,Imaging,Unknown,2,0.0,Completed
+A0987,25-34,Mediterranean,No,Active,4,2,2025,Lab Panel,Diagnostics,Third,0,5.0,Completed
+A0988,25-34,Black Sea,No,Active,7,3,2025,Routine Check-up,Antenatal Care,Second,1,,Missed
+A0989,35+,Aegean,Yes,Active,4,2,2025,Lab Panel,Diagnostics,First,2,0.0,Completed
+A0990,18-24,Mediterranean,Yes,Active,7,3,2025,Lab Panel,Diagnostics,Second,1,,Missed
+A0991,25-34,Central Anatolia,Yes,Inactive,11,4,2025,Lab Panel,Diagnostics,First,2,,Missed
+A0992,35+,Marmara,Yes,Active,3,1,2025,Routine Check-up,Antenatal Care,Third,3,0.0,Completed
+A0993,18-24,Marmara,Yes,Active,10,4,2025,Lab Panel,Diagnostics,Second,2,5.0,Completed
+A0994,35+,Mediterranean,Yes,Active,4,2,2025,OB-GYN Consultation,Consultation,Second,1,,Missed
+A0995,35+,Aegean,Yes,Active,2,1,2025,Routine Check-up,Antenatal Care,First,3,,Missed
+A0996,35+,Aegean,Yes,Active,8,3,2025,OB-GYN Consultation,Consultation,Unknown,1,3.0,Completed
+A0997,25-34,Marmara,No,Active,9,3,2025,Routine Check-up,Antenatal Care,First,0,0.0,Completed
+A0998,25-34,Marmara,Yes,Active,1,1,2025,Routine Check-up,Antenatal Care,Unknown,3,,Missed
+A0999,25-34,Central Anatolia,No,Active,7,3,2025,Lab Panel,Diagnostics,First,0,,Missed
+A1000,25-34,Marmara,Yes,Active,7,3,2025,Routine Check-up,Antenatal Care,Third,1,0.0,Completed
